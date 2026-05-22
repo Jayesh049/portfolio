@@ -1,0 +1,81 @@
+/* devhouse-final.html — 3 theme palettes */
+[data-theme="obsidian"] {
+  --bg: #080809;
+  --bg2: #0f0f12;
+  --bg3: #141418;
+  --surface: #1a1a20;
+  --ink: #f0ede8;
+  --ink2: rgba(240, 237, 232, 0.55);
+  --ink3: rgba(240, 237, 232, 0.2);
+  --ink4: rgba(240, 237, 232, 0.07);
+  --accent: #e8d5b0;
+  --accent2: #c9aa7c;
+  --accent3: #8a7255;
+  --glow: rgba(232, 213, 176, 0.3);
+  --glow2: rgba(201, 170, 124, 0.2);
+  --border: rgba(240, 237, 232, 0.1);
+  --border2: rgba(240, 237, 232, 0.06);
+  --tag-bg: rgba(232, 213, 176, 0.1);
+  --tag-fg: rgba(232, 213, 176, 0.7);
+  --nav-bg: rgba(8, 8, 9, 0.9);
+  --cursor-blend: screen;
+}
+
+[data-theme="rose"] {
+  --bg: #faf5f2;
+  --bg2: #f3ebe6;
+  --bg3: #ede0d8;
+  --surface: #ffffff;
+  --ink: #1e1008;
+  --ink2: rgba(30, 16, 8, 0.55);
+  --ink3: rgba(30, 16, 8, 0.28);
+  --ink4: rgba(30, 16, 8, 0.07);
+  --accent: #b8614e;
+  --accent2: #8c4538;
+  --accent3: #e8a090;
+  --glow: rgba(184, 97, 78, 0.3);
+  --glow2: rgba(140, 69, 56, 0.2);
+  --border: rgba(30, 16, 8, 0.12);
+  --border2: rgba(30, 16, 8, 0.06);
+  --tag-bg: rgba(184, 97, 78, 0.1);
+  --tag-fg: rgba(140, 69, 56, 0.8);
+  --nav-bg: rgba(250, 245, 242, 0.92);
+  --cursor-blend: multiply;
+}
+
+[data-theme="teal"] {
+  --bg: #05090d;
+  --bg2: #091218;
+  --bg3: #0d1a24;
+  --surface: #112130;
+  --ink: #c8e8f0;
+  --ink2: rgba(200, 232, 240, 0.52);
+  --ink3: rgba(200, 232, 240, 0.22);
+  --ink4: rgba(200, 232, 240, 0.07);
+  --accent: #38d4c4;
+  --accent2: #1fa898;
+  --accent3: #80ffe8;
+  --glow: rgba(56, 212, 196, 0.35);
+  --glow2: rgba(31, 168, 152, 0.2);
+  --border: rgba(200, 232, 240, 0.1);
+  --border2: rgba(200, 232, 240, 0.05);
+  --tag-bg: rgba(56, 212, 196, 0.1);
+  --tag-fg: rgba(56, 212, 196, 0.75);
+  --nav-bg: rgba(5, 9, 13, 0.9);
+  --cursor-blend: screen;
+}
+
+/* Legacy aliases used in editorial.css */
+html[data-theme] {
+  --paper: var(--bg);
+  --mist: var(--bg2);
+  --sage: var(--accent);
+  --clay: var(--accent3);
+  --dusk: var(--accent2);
+  --night: var(--bg3);
+  --line: var(--border);
+}
+
+html {
+  transition: background-color 0.7s ease, color 0.7s ease;
+}

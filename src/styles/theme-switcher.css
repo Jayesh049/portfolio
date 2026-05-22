@@ -1,0 +1,78 @@
+/* devhouse-final.html — floating theme switcher */
+#theme-sw {
+  position: fixed;
+  bottom: 36px;
+  right: 36px;
+  z-index: 600;
+  display: flex;
+  gap: 10px;
+  align-items: center;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 50px;
+  padding: 8px 14px;
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.25);
+  transition: background 0.5s ease, border-color 0.5s ease, box-shadow 0.5s ease;
+}
+
+#theme-sw span {
+  font-family: "DM Mono", "JetBrains Mono", monospace;
+  font-size: 0.6rem;
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+  color: var(--ink2);
+  transition: color 0.5s ease;
+}
+
+.tbtn {
+  width: 24px;
+  height: 24px;
+  border-radius: 50%;
+  border: 2.5px solid transparent;
+  cursor: pointer;
+  padding: 0;
+  transition: transform 0.25s ease, border-color 0.25s ease, box-shadow 0.3s ease;
+  position: relative;
+  overflow: hidden;
+  background: transparent;
+}
+
+.tbtn::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border-radius: 50%;
+}
+
+.tbtn:hover {
+  transform: scale(1.2);
+}
+
+.tbtn.on {
+  border-color: var(--accent);
+  box-shadow: 0 0 0 3px var(--glow);
+  transform: scale(1.15);
+}
+
+.tbtn[data-t="obsidian"]::before {
+  background: conic-gradient(#080809 50%, #e8d5b0 50%);
+}
+
+.tbtn[data-t="rose"]::before {
+  background: conic-gradient(#faf5f2 50%, #b8614e 50%);
+}
+
+.tbtn[data-t="teal"]::before {
+  background: conic-gradient(#05090d 50%, #38d4c4 50%);
+}
+
+@media (max-width: 768px) {
+  #theme-sw {
+    right: 16px;
+    bottom: 16px;
+    padding: 6px 10px;
+    gap: 8px;
+  }
+}
